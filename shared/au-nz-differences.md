@@ -1,6 +1,6 @@
 # Key Differences Between Australia and New Zealand -- Electrical
 
-> Distilled reference for tradie-ai skills. Data sourced from compliance and standards research.
+> Distilled reference for au-nz-elec-est-agent skills. Data sourced from compliance and standards research.
 
 ---
 

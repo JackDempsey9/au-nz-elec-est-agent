@@ -103,4 +103,4 @@ Under the **Trans-Tasman Mutual Recognition Act 1997 (TTMRA)**, Australian licen
 
 ---
 
-*Sourced from tradie-ai compliance research. EWRB registration framework is transitioning (Sept 2024 -- Sept 2027); verify current registration classes with ewrb.govt.nz.*
+*Sourced from au-nz-elec-est-agent compliance research. EWRB registration framework is transitioning (Sept 2024 -- Sept 2027); verify current registration classes with ewrb.govt.nz.*

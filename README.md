@@ -41,7 +41,7 @@ Electrical contractors and estimators working on commercial and industrial proje
 ### Claude Code
 
 ```bash
-claude --plugin-dir /path/to/tradie-ai
+claude --plugin-dir /path/to/au-nz-elec-est-agent
 ```
 
 Or add to your project's `.claude/settings.json`:
@@ -49,7 +49,7 @@ Or add to your project's `.claude/settings.json`:
 ```json
 {
   "enabledPlugins": {
-    "tradie-ai@local": true
+    "au-nz-elec-est-agent@local": true
   }
 }
 ```

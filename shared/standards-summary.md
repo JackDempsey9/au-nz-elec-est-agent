@@ -1,7 +1,7 @@
 # AS/NZS Electrical Standards — Quick Reference
 
 Key standards for AU/NZ commercial and industrial electrical estimating.
-Sourced from compliance research; used by multiple tradie-ai skills.
+Sourced from compliance research; used by multiple au-nz-elec-est-agent skills.
 
 ## Core Installation Standards
 
@@ -35,4 +35,4 @@ Sourced from compliance research; used by multiple tradie-ai skills.
 
 ---
 
-*Compiled from tradie-ai research docs. Editions and scope reflect current AU/NZ regulatory requirements.*
+*Compiled from au-nz-elec-est-agent research docs. Editions and scope reflect current AU/NZ regulatory requirements.*

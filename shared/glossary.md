@@ -1,7 +1,7 @@
 # Australian and New Zealand Electrical Estimating Glossary
 
 Common abbreviations and trade terms used across AU/NZ electrical estimating.
-Sourced from industry research; used by multiple tradie-ai skills.
+Sourced from industry research; used by multiple au-nz-elec-est-agent skills.
 
 | Term | Meaning |
 |------|---------|
@@ -53,4 +53,4 @@ Sourced from industry research; used by multiple tradie-ai skills.
 
 ---
 
-*Compiled from tradie-ai research docs. Terms reflect current AU/NZ industry usage.*
+*Compiled from au-nz-elec-est-agent research docs. Terms reflect current AU/NZ industry usage.*

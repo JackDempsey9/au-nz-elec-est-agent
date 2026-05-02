@@ -268,4 +268,4 @@ Working reference for the compliance-check skill. Covers key clauses, common vio
 
 ---
 
-*Compiled from tradie-ai compliance research. All clause references are to current editions as at May 2024.*
+*Compiled from au-nz-elec-est-agent compliance research. All clause references are to current editions as at May 2024.*

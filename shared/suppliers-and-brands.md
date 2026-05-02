@@ -1,6 +1,6 @@
 # Australian and New Zealand Electrical Suppliers and Brands
 
-> Distilled reference for tradie-ai skills. Data sourced from industry research.
+> Distilled reference for au-nz-elec-est-agent skills. Data sourced from industry research.
 > Brands listed are commonly specified in the AU/NZ market -- not endorsements.
 
 ## Major Wholesalers

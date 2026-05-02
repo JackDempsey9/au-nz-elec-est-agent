@@ -110,4 +110,4 @@ Always check the specific state regulator's current definitions, as prescribed w
 
 ---
 
-*Sourced from tradie-ai compliance research. Verify current portal URLs and deadlines with the relevant state regulator.*
+*Sourced from au-nz-elec-est-agent compliance research. Verify current portal URLs and deadlines with the relevant state regulator.*
