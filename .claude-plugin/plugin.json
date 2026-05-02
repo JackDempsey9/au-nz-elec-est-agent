@@ -1,0 +1,10 @@
+{
+  "name": "au-nz-elec-est-agent",
+  "version": "0.1.0",
+  "description": "AI-powered electrical estimating tools for Australian and New Zealand electrical contractors. Free skills and agents for quoting, compliance, cable sizing, SWMS generation, and trade documentation — built on real AU/NZ standards, rates, and industry practices.",
+  "author": {
+    "name": "Jack Dempsey"
+  },
+  "license": "MIT",
+  "keywords": ["electrical", "estimating", "australia", "new-zealand", "trades", "AS/NZS-3000"]
+}
